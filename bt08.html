@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        html {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .form {
+            position: relative;
+        }
+        form {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width:  465px;
+            height: 436px;
+            border: 1px solid;
+            text-align: center;
+            padding: 30px;
+        }
+        .blank {
+            background-color: #E5E5E5;
+            width: 100%;
+            height: 200px;
+            border-radius: 16px;
+            margin-bottom: 20px;
+        }
+        h3, p {
+            opacity: 0.7;
+            margin-bottom: 10px;
+        }
+        input {
+            width: 100%;
+            margin-top: 10px;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid rgba(0, 0, 0, 0.5);
+        }
+        input[type="submit"] {
+            background-color: #4F4F4F;
+            color: white;
+        }
+        .icon {
+            background-color: #E5E5E5;
+            width: 25px;
+            line-height: 25px;
+            text-align: center;
+            border-radius: 50%;
+            position: fixed;
+            top: 1%;
+            right: 1%;
+        }
+    </style>
+</head>
+<body>
+    <div class="form">
+        <form action="">
+            <div class="blank"></div>
+            <h3>Send a feedback!</h3>
+            <p>Leave your feedback here.</p>
+            <input type="text" placeholder="Type text...">
+            <input type="submit" value="Yeah, thanks!">
+            <div class="icon"><i class="fa-solid fa-x"></i></div>
+        </form>
+    </div>
+</body>
+</html>
